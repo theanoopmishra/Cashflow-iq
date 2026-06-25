@@ -1,0 +1,6 @@
+{
+  "name": "CashFlowIQ",
+  "description": "AI-powered MSME cash flow intelligence, transaction categorization, and automated credit scoring platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
